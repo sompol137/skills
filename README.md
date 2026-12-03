@@ -1,4 +1,4 @@
-# skills
+# Agent Skills
 
 Personal [agent skills](https://skills.sh) for Claude Code and other coding agents.
 
