@@ -4,6 +4,7 @@ Personal [agent skills](https://skills.sh) for Claude Code and other coding agen
 
 | Skill | What it does |
 | ----- | ------------ |
+| [codex-image](skills/codex-image) | Generates or edits any PNG image through the Codex CLI on your ChatGPT subscription (needs `codex login`) |
 | [new-worktree](skills/new-worktree) | `/new-worktree <task>`: proposes a GitHub Flow branch name, creates the worktree in `.worktrees/`, copies `.worktreeinclude` files (default `.env*`), installs dependencies |
 
 ## Install
